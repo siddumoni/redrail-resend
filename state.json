@@ -51,7 +51,7 @@
         "departure_time": "14:15",
         "duration": "06:00",
         "from_station": "MAS",
-        "last_updated": "Few mins ago",
+        "last_updated": "1 hr ago",
         "price": 1385,
         "quota": "GN",
         "status_text": "NOT AVAILABLE",
@@ -67,10 +67,10 @@
         "departure_time": "14:15",
         "duration": "06:00",
         "from_station": "MAS",
-        "last_updated": "11 hr ago",
+        "last_updated": "30 mins ago",
         "price": 1625,
         "quota": "TQ",
-        "status_text": "TQWL 1",
+        "status_text": "NOT AVAILABLE",
         "to_station": "CBE",
         "train_name": "Cbe Vandebharat",
         "train_no": "20643"
@@ -83,7 +83,7 @@
         "departure_time": "14:15",
         "duration": "06:00",
         "from_station": "MAS",
-        "last_updated": "30 mins ago",
+        "last_updated": "1 hr ago",
         "price": 2505,
         "quota": "GN",
         "status_text": "NOT AVAILABLE",
@@ -99,7 +99,7 @@
         "departure_time": "14:15",
         "duration": "06:00",
         "from_station": "MAS",
-        "last_updated": "30 mins ago",
+        "last_updated": "1 hr ago",
         "price": 3030,
         "quota": "TQ",
         "status_text": "NOT AVAILABLE",
@@ -108,7 +108,7 @@
         "train_no": "20643"
       }
     },
-    "last_success_ts": "2026-11-30T05:20:21.146156+00:00",
+    "last_success_ts": "2026-11-30T05:30:22.580101+00:00",
     "watch_id": "train:chennai:coimbatore:2026-11-30"
   },
   "train:chennai:coimbatore:2026-12-06": {
