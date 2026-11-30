@@ -51,7 +51,7 @@
         "departure_time": "14:15",
         "duration": "06:00",
         "from_station": "MAS",
-        "last_updated": "1 hr ago",
+        "last_updated": "2 hr ago",
         "price": 1385,
         "quota": "GN",
         "status_text": "NOT AVAILABLE",
@@ -67,7 +67,7 @@
         "departure_time": "14:15",
         "duration": "06:00",
         "from_station": "MAS",
-        "last_updated": "30 mins ago",
+        "last_updated": "2 hr ago",
         "price": 1625,
         "quota": "TQ",
         "status_text": "NOT AVAILABLE",
@@ -83,7 +83,7 @@
         "departure_time": "14:15",
         "duration": "06:00",
         "from_station": "MAS",
-        "last_updated": "1 hr ago",
+        "last_updated": "30 mins ago",
         "price": 2505,
         "quota": "GN",
         "status_text": "NOT AVAILABLE",
@@ -99,7 +99,7 @@
         "departure_time": "14:15",
         "duration": "06:00",
         "from_station": "MAS",
-        "last_updated": "1 hr ago",
+        "last_updated": "3 hr ago",
         "price": 3030,
         "quota": "TQ",
         "status_text": "NOT AVAILABLE",
@@ -108,7 +108,7 @@
         "train_no": "20643"
       }
     },
-    "last_success_ts": "2026-11-30T06:30:19.626362+00:00",
+    "last_success_ts": "2026-11-30T06:40:20.669397+00:00",
     "watch_id": "train:chennai:coimbatore:2026-11-30"
   },
   "train:chennai:coimbatore:2026-12-06": {
